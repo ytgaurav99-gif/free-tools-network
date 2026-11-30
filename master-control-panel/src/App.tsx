@@ -105,8 +105,8 @@ export const App: React.FC = () => {
           <section className="grid gap-4 sm:grid-cols-4">
             <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">Registered Websites</div><div className="text-2xl font-bold">{sites.length}</div></div>
             <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">Total Tools</div><div className="text-2xl font-bold">{sites.reduce((s, w) => s + w.toolsCount, 0)}</div></div>
-            <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">GA4 Analytics</div><div className="text-sm font-semibold text-amber-600">Not Connected</div></div>
-            <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">Search Console API</div><div className="text-sm font-semibold text-amber-600">Not Connected</div></div>
+            <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">GA4 Analytics</div><div className="text-sm font-semibold text-amber-600">{sites.filter((s) => s.gaConnected).length}/{sites.length} Connected</div></div>
+            <div className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-4"><div className="text-xs text-[var(--ftn-muted)]">Search Console</div><div className="text-sm font-semibold text-emerald-600">{sites.filter((s) => s.gscConnected).length}/{sites.length} Verified</div></div>
           </section>
 
           <section className="rounded-xl border border-[var(--ftn-border)] bg-[var(--ftn-surface)] p-5">
@@ -114,17 +114,24 @@ export const App: React.FC = () => {
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-[var(--ftn-border)] text-xs uppercase text-[var(--ftn-muted)]">
-                  <tr><th className="py-2">Site</th><th className="py-2">Tools</th><th className="py-2">GA4</th><th className="py-2">GSC</th><th className="py-2">Host</th><th className="py-2">Action</th></tr>
+                  <tr><th className="py-2">Site</th><th className="py-2">Tools</th><th className="py-2">Status</th><th className="py-2">GA4</th><th className="py-2">GSC</th><th className="py-2">Host</th><th className="py-2">Action</th></tr>
                 </thead>
                 <tbody className="divide-y divide-[var(--ftn-border)]">
                   {sites.map((s) => (
                     <tr key={s.id}>
-                      <td className="py-2.5 font-medium">{s.name} <span className="block text-xs text-[var(--ftn-muted)]">{s.url}</span></td>
+                      <td className="py-2.5 font-medium">
+                        {s.name}
+                        <a href={s.url} target="_blank" rel="noopener noreferrer" className="block text-xs text-[var(--ftn-accent)] hover:underline">{s.url}</a>
+                      </td>
                       <td className="py-2.5">{s.toolsCount}</td>
-                      <td className="py-2.5 text-xs">{s.gaConnected ? 'Connected' : 'Not Connected'}</td>
-                      <td className="py-2.5 text-xs">{s.gscConnected ? 'Connected' : 'Not Connected'}</td>
+                      <td className="py-2.5 text-xs"><span className={s.status === 'live' ? 'rounded-full bg-emerald-100 px-2 py-0.5 font-semibold text-emerald-700' : 'rounded-full bg-slate-100 px-2 py-0.5 text-slate-700'}>{s.status === 'live' ? 'Live' : s.status}</span></td>
+                      <td className="py-2.5 text-xs">{s.gaConnected ? <span className="text-emerald-600 font-medium">Connected</span> : <span className="text-amber-600">Not Connected</span>}</td>
+                      <td className="py-2.5 text-xs">{s.gscConnected ? <span className="text-emerald-600 font-medium">Verified</span> : <span className="text-amber-600">Not Connected</span>}</td>
                       <td className="py-2.5 text-xs">{s.deploymentTarget}</td>
-                      <td className="py-2.5"><button type="button" onClick={() => setSites((p) => p.filter((x) => x.id !== s.id))} className="text-xs text-red-600 hover:underline">Remove</button></td>
+                      <td className="py-2.5 space-x-3">
+                        <a href={`${s.url}${s.sitemapPath}`} target="_blank" rel="noopener noreferrer" className="text-xs text-[var(--ftn-accent)] hover:underline">Sitemap</a>
+                        <button type="button" onClick={() => setSites((p) => p.filter((x) => x.id !== s.id))} className="text-xs text-red-600 hover:underline">Remove</button>
+                      </td>
                     </tr>
                   ))}
                 </tbody>

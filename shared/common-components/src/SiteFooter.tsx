@@ -1,6 +1,23 @@
 import React from 'react';
 import type { NavItem } from './SiteHeader';
 
+export interface NetworkSiteLink {
+  name: string;
+  label: string;
+  url: string;
+}
+
+export const NETWORK_SITES: NetworkSiteLink[] = [
+  { name: 'PixelCraft Free', label: 'Image Tools', url: 'https://ftn-image-tools.pages.dev/' },
+  { name: 'DocuSwift Free', label: 'PDF Tools', url: 'https://ftn-pdf-tools.pages.dev/' },
+  { name: 'ScanCraft Free', label: 'QR & Barcode Tools', url: 'https://ftn-qr-tools.pages.dev/' },
+  { name: 'LexiKit Free', label: 'Text & Dev Tools', url: 'https://ftn-text-tools.pages.dev/' },
+  { name: 'FinCalc Free', label: 'Calculators', url: 'https://ftn-calculator-tools.pages.dev/' },
+  { name: 'ChronoDesk Free', label: 'Date & Time Tools', url: 'https://ftn-date-time-tools.pages.dev/' },
+  { name: 'MetricFlow Free', label: 'Unit Converters', url: 'https://ftn-unit-converter.pages.dev/' },
+  { name: 'ChromaLab Free', label: 'Color & CSS Tools', url: 'https://ftn-color-tools.pages.dev/' }
+];
+
 export interface SiteFooterProps {
   siteName: string;
   description: string;
@@ -59,6 +76,24 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             Your files and inputs are processed directly in your browser whenever possible. We do not
             require sign-ups or store your private documents.
           </p>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-6xl border-t border-[var(--ftn-border)] px-4 py-6 sm:px-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ftn-text)]">
+          More FreeToolsNetwork Sites
+        </p>
+        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+          {NETWORK_SITES.filter((site) => site.name !== siteName).map((site) => (
+            <a
+              key={site.url}
+              href={site.url}
+              rel="noopener"
+              className="hover:text-[var(--ftn-accent)]"
+            >
+              {site.label} ({site.name})
+            </a>
+          ))}
         </div>
       </div>
 

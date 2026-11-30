@@ -32,6 +32,19 @@ FreeToolsNetwork/
 3. **Zero-Budget Infrastructure**: No paid APIs, no paid databases, and no subscription services required. Hosted on Cloudflare Pages (free tier) with GitHub source control.
 4. **Honest Telemetry & Auth**: The Master Control Panel never fabricates analytics or Search Console metrics. Unconnected integrations clearly display "Not Connected" until configured via OAuth/API credentials.
 
+## Live Websites (Cloudflare Pages)
+
+| Website | Brand | Tools | Live URL |
+|---|---|---|---|
+| `websites/image-tools` | PixelCraft Free | 9 | https://ftn-image-tools.pages.dev |
+| `websites/pdf-tools` | DocuSwift Free | 8 | https://ftn-pdf-tools.pages.dev |
+| `websites/qr-tools` | ScanCraft Free | 8 | https://ftn-qr-tools.pages.dev |
+| `websites/text-tools` | LexiKit Free | 9 | https://ftn-text-tools.pages.dev |
+| `websites/calculator-tools` | FinCalc Free | 9 | https://ftn-calculator-tools.pages.dev |
+| `websites/date-time-tools` | ChronoDesk Free | 6 | https://ftn-date-time-tools.pages.dev |
+| `websites/unit-converter` | MetricFlow Free | 7 | https://ftn-unit-converter.pages.dev |
+| `websites/color-tools` | ChromaLab Free | 7 | https://ftn-color-tools.pages.dev |
+
 ## Development Roadmap
 
 - **Phase 1**: Main directory structure and foundational documentation *(Current)*

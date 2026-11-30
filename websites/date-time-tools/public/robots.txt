@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chronodesk-free.pages.dev/sitemap.xml

@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ftn-accent: #0284c7;
+  --ftn-accent-hover: #0369a1;
+  --ftn-accent-soft: rgba(2, 132, 199, 0.12);
+}
+
+html.dark,
+[data-theme='dark'] {
+  --ftn-accent: #38bdf8;
+  --ftn-accent-hover: #7dd3fc;
+  --ftn-accent-soft: rgba(56, 189, 248, 0.16);
+}

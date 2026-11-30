@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://metricflow-free.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/length-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/weight-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/temperature-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/speed-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/area-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/volume-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://metricflow-free.pages.dev/data-storage-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>

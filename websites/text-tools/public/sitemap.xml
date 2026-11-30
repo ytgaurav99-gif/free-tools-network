@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lexikit-free.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/word-counter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/character-counter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/case-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/remove-duplicate-lines</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/remove-extra-spaces</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/text-sorter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/text-reverser</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/slug-generator</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lexikit-free.pages.dev/text-diff</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>

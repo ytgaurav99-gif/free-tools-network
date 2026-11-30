@@ -1,0 +1,16 @@
+{
+  "provider": "Cloudflare Pages (Free Tier)",
+  "sites": [
+    { "project": "ftn-image-tools", "rootDirectory": "websites/image-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-pdf-tools", "rootDirectory": "websites/pdf-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-qr-tools", "rootDirectory": "websites/qr-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-text-tools", "rootDirectory": "websites/text-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-calculator-tools", "rootDirectory": "websites/calculator-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-date-time-tools", "rootDirectory": "websites/date-time-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-unit-converter", "rootDirectory": "websites/unit-converter", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" },
+    { "project": "ftn-color-tools", "rootDirectory": "websites/color-tools", "buildCommand": "npm install && npm run build", "outputDirectory": "dist" }
+  ],
+  "masterControlPanel": {
+    "note": "Deploy on private/owner-only infrastructure behind Cloudflare Access or VPN; never expose publicly without MFA + OwnerAuthService."
+  }
+}

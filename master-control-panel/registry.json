@@ -1,0 +1,12 @@
+{
+  "websites": [
+    { "id": "image-tools", "name": "PixelCraft Free", "folder": "websites/image-tools", "url": "https://pixelcraft-free.pages.dev", "toolsCount": 9, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "pdf-tools", "name": "DocuSwift Free", "folder": "websites/pdf-tools", "url": "https://docuswift-free.pages.dev", "toolsCount": 8, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "qr-tools", "name": "ScanCraft Free", "folder": "websites/qr-tools", "url": "https://scancraft-free.pages.dev", "toolsCount": 8, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "text-tools", "name": "LexiKit Free", "folder": "websites/text-tools", "url": "https://lexikit-free.pages.dev", "toolsCount": 9, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "calculator-tools", "name": "FinCalc Free", "folder": "websites/calculator-tools", "url": "https://fincalc-free.pages.dev", "toolsCount": 9, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "date-time-tools", "name": "ChronoDesk Free", "folder": "websites/date-time-tools", "url": "https://chronodesk-free.pages.dev", "toolsCount": 6, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "unit-converter", "name": "MetricFlow Free", "folder": "websites/unit-converter", "url": "https://metricflow-free.pages.dev", "toolsCount": 7, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" },
+    { "id": "color-tools", "name": "ChromaLab Free", "folder": "websites/color-tools", "url": "https://chromalab-free.pages.dev", "toolsCount": 7, "status": "configured", "gaConnected": false, "gscConnected": false, "sitemapPath": "/sitemap.xml", "deploymentTarget": "Cloudflare Pages" }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://chromalab-free.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/hex-to-rgb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/rgb-to-hex</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/hsl-converter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/color-picker</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/palette-generator</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/gradient-generator</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chromalab-free.pages.dev/contrast-checker</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>

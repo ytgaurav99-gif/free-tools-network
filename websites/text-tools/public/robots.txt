@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://lexikit-free.pages.dev/sitemap.xml
+Sitemap: https://ftn-text-tools.pages.dev/sitemap.xml

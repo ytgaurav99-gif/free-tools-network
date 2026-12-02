@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://fincalc-free.pages.dev/sitemap.xml
+Sitemap: https://ftn-calculator-tools.pages.dev/sitemap.xml

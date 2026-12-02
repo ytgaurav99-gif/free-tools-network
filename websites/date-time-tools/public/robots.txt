@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://chronodesk-free.pages.dev/sitemap.xml
+Sitemap: https://ftn-date-time-tools.pages.dev/sitemap.xml
